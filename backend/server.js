@@ -12,7 +12,7 @@ const dns = require("dns");
 dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 //schema linked
-const Student=require("./models/Student")
+const Student=require("./models/student")
 
 mongoose.connect(process.env.MONGO_URL)
 .then(()=>console.log("Mongodb connected"))
